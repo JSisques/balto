@@ -8,7 +8,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0002](0002-rust-as-implementation-language.md) | Rust as the implementation language | Accepted |
 | [0003](0003-documentation-and-adrs.md) | Documentation in `docs/`, decisions as ADRs, diagrams in Mermaid | Accepted |
 | [0004](0004-layered-runtime-with-native-and-external-agents.md) | Layered runtime with native and external agents | Accepted, amended by ADR-0008 |
-| [0005](0005-mvp-uses-local-models-only.md) | The MVP uses local models only | Accepted (OpenAI-compatible adapter proposed) |
+| [0005](0005-mvp-uses-local-models-only.md) | The MVP uses local models only | Accepted |
 | [0006](0006-mvp-scope.md) | MVP scope | Amended by ADR-0008 |
 | [0007](0007-release-please-and-first-version.md) | Releases with release-please, starting at v0.1.0 | Accepted |
 | [0008](0008-tui-in-the-mvp.md) | The MVP includes the TUI | Accepted |
@@ -16,10 +16,11 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0010](0010-core-libraries.md) | Core libraries | Accepted |
 | [0011](0011-ddd-and-hexagonal-workspace-layout.md) | DDD and hexagonal workspace layout | Accepted |
 | [0012](0012-protocol-commands-and-events.md) | Protocol commands and events of the MVP | Accepted (scope of `AlwaysThisSession` proposed) |
-| [0013](0013-configuration-file.md) | Configuration file | Accepted (global file location proposed) |
+| [0013](0013-configuration-file.md) | Configuration file | Accepted |
 | [0014](0014-ci-checks-and-branch-protection.md) | CI checks and branch protection | Accepted |
 | [0015](0015-public-repository-dual-licensed.md) | Public repository, dual-licensed MIT OR Apache-2.0 | Accepted |
 | [0016](0016-token-efficiency-is-a-primary-goal.md) | Token efficiency is a primary goal | Accepted |
+| [0017](0017-one-version-for-the-whole-workspace.md) | One version for the whole workspace | Accepted |
 
 ## Template
 
