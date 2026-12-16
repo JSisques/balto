@@ -11,7 +11,7 @@ Status: design only. Nothing in this document is built yet. The layer split and 
 | Principle | Meaning |
 |-----------|---------|
 | Control | Balto controls the loop, state, context, tools, and lifecycle of its native agents |
-| Efficiency | Fewer tokens, fewer calls, lower cost, without lowering quality. Measured, not promised |
+| Efficiency | A primary goal: fewer tokens, fewer calls, lower cost per task completed correctly, without lowering quality. Measured, not promised ([ADR-0016](decisions/0016-token-efficiency-is-a-primary-goal.md)) |
 | Provider agnostic | No dependency on one provider, model, or agent runtime |
 | Composability | Models, agents, tools, and workflows can be combined |
 | Observability | Every decision, call, token, cost, event, and result is recorded |

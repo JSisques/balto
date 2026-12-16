@@ -19,6 +19,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0013](0013-configuration-file.md) | Configuration file | Accepted (global file location proposed) |
 | [0014](0014-ci-checks-and-branch-protection.md) | CI checks and branch protection | Accepted |
 | [0015](0015-public-repository-dual-licensed.md) | Public repository, dual-licensed MIT OR Apache-2.0 | Accepted |
+| [0016](0016-token-efficiency-is-a-primary-goal.md) | Token efficiency is a primary goal | Accepted (MVP measurement proposed) |
 
 ## Template
 
