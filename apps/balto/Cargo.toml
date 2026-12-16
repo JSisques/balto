@@ -1,0 +1,9 @@
+[package]
+name = "balto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Runtime and harness for AI agents: the TUI and the non-interactive CLI."
+
+[dependencies]
