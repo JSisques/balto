@@ -18,6 +18,7 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 |-------|---------------------|
 | Release type for the workspace | How release-please versions a Cargo workspace of several crates and one binary ([ADR-0007](decisions/0007-release-please-and-first-version.md), [ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)) |
 | License | Which license the repository uses, if it goes public |
+| Public or private | GitHub refuses branch protection on a private repository on the free plan ([repository.md](repository.md)). Options: make it public, pay for GitHub Pro, or keep pull requests as an unenforced convention. Decided together with the license |
 
 ## Needed by phase 1 (minimal runtime)
 
