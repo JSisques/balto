@@ -1,0 +1,30 @@
+# Architecture Decision Records
+
+Each file records one decision: what was decided, why, and what it costs.
+
+| ADR | Decision | Status |
+|-----|----------|--------|
+| [0001](0001-project-name-balto.md) | Project name: Balto | Accepted |
+| [0002](0002-rust-as-implementation-language.md) | Rust as the implementation language | Accepted |
+| [0003](0003-documentation-and-adrs.md) | Documentation in `docs/`, decisions as ADRs, diagrams in Mermaid | Accepted |
+| [0004](0004-layered-runtime-with-native-and-external-agents.md) | Layered runtime with native and external agents | Accepted |
+
+## Template
+
+```markdown
+# ADR-NNNN: <decision, as a short sentence>
+
+- **Status:** Proposed | Accepted | Superseded by ADR-NNNN | Amended by ADR-NNNN
+- **Date:** YYYY-MM-DD
+
+## Decision
+
+## Context
+
+## Consequences
+
+## Alternatives rejected
+
+| Alternative | Why not |
+|-------------|---------|
+```

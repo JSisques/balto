@@ -1,0 +1,24 @@
+# Roadmap
+
+What Balto builds next, in order. The runtime comes first; interfaces come after it is validated ([ADR-0004](docs/decisions/0004-layered-runtime-with-native-and-external-agents.md)). What is still undecided is in [open questions](docs/open-questions.md).
+
+When a phase is planned, add its ADRs and issues here. When it ships and is checked, remove it from here.
+
+## Next: define the MVP
+
+Not defined yet. Its scope is the first [open question](docs/open-questions.md).
+
+## Phases
+
+| Phase | Builds | Goal |
+|-------|--------|------|
+| 1. Minimal runtime | One native agent, one provider, the agent loop, basic state, one simple tool, execution limits | Complete a simple task end to end |
+| 2. Tool runtime | Filesystem, terminal, Git, tool registry, validation and permissions, error handling | |
+| 3. Context engine | Dynamic context, token budgets, file selection, tool results, first compaction, context offloading | |
+| 4. Sessions and recovery | Persistence, checkpoints, resumption, events, cancellation and timeouts | |
+| 5. Providers and routing | Anthropic, OpenAI, OpenAI-compatible endpoints, local servers, cost metrics, model selection | |
+| 6. MCP | MCP client, tool discovery, server management, Balto's own MCP server | |
+| 7. Multi-agent | Subagents, isolated contexts, delegation, planning, dependencies, verification | |
+| 8. External runtimes | Adapters for runtimes with a supported API: Claude Agent SDK, OpenCode, others | |
+| 9. Engineering workflows | GitHub issues, change planning, implementation, tests, review, pull request preparation | |
+| 10. Interfaces | Full CLI, TUI, stable API, further integrations | |
