@@ -1,6 +1,6 @@
 # ADR-0016: Token efficiency is a primary goal
 
-- **Status:** Accepted (MVP measurement proposed)
+- **Status:** Accepted
 - **Date:** 2026-12-16
 
 ## Decision
@@ -8,7 +8,7 @@
 1. **Using as few tokens as possible, without lowering the quality of the result, is a primary goal of Balto** and one of the reasons it exists. It is not a later optimization.
 2. Efficiency is **measured, not claimed**. The metric that matters is tokens (and cost) **per task completed correctly**: saving tokens in a way that causes retries or wrong results is a loss.
 3. The strategies are decided later, each through its own ADR, from measurements. The candidates are listed in [architecture.md](../architecture.md#context-engine).
-4. Proposed: the MVP **measures before it optimizes**. Every turn records the tokens it sent and received, and how much of the context each part took (system prompt, tool definitions, history, tool results), so the first optimizations start from a baseline.
+4. The MVP **measures before it optimizes**. Every turn records the tokens it sent and received, and how much of the context each part took (system prompt, tool definitions, history, tool results), so the first optimizations start from a baseline.
 
 ## Context
 

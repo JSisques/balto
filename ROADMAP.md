@@ -6,7 +6,7 @@ When a phase is planned, add its ADRs and issues here. When it ships and is chec
 
 ## Next: v0.1.0, the MVP
 
-A terminal coding agent on a local repository, with local models: the agent loop, file and terminal tools behind approvals, an MCP client, an iteration limit, and a TUI ([ADR-0005](docs/decisions/0005-mvp-uses-local-models-only.md), [ADR-0006](docs/decisions/0006-mvp-scope.md), [ADR-0008](docs/decisions/0008-tui-in-the-mvp.md)). Done when it fixes a failing test in a real repository with a local model and at least one MCP server.
+A terminal coding agent on a local repository, with local models: the agent loop, file and terminal tools behind approvals, an MCP client, an iteration limit, a TUI, and per-turn token measurement as the baseline for later optimizations ([ADR-0016](docs/decisions/0016-token-efficiency-is-a-primary-goal.md), [ADR-0005](docs/decisions/0005-mvp-uses-local-models-only.md), [ADR-0006](docs/decisions/0006-mvp-scope.md), [ADR-0008](docs/decisions/0008-tui-in-the-mvp.md)). Done when it fixes a failing test in a real repository with a local model and at least one MCP server.
 
 Before the first line of code: the [open questions](docs/open-questions.md) marked as needed before code.
 
