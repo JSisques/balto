@@ -53,6 +53,17 @@ flowchart TD
 | Cost Engine | Tokens, calls, cache, estimated cost, and budgets per session, task, agent, and provider |
 | Observability | Traces of every run: decisions, prompts, responses, tools, errors, latency, tokens, and results |
 
+## Interfaces and the runtime
+
+Interfaces talk to the runtime only through serializable **commands** (start a session, send a prompt, reply to an approval, cancel) and **events** (streamed output, tool calls and results, approval requests, errors, completion). In the MVP they share one process, connected by channels; the runtime owns its executor, so a GPUI app or an HTTP server can be added later as one more client ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)).
+
+```mermaid
+flowchart LR
+    TUI[TUI] & CLI[CLI] & GPUI["GPUI app (later)"] & HTTP["HTTP server (later)"]
+    TUI & CLI & GPUI & HTTP -- commands --> RT["Balto runtime"]
+    RT -- events --> TUI & CLI & GPUI & HTTP
+```
+
 ## Agent modes
 
 | Mode | What Balto controls |
