@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "apps/*"]
+
+# One version for every crate and the binary (ADR-0017). release-please bumps it.
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JSisques/balto"
+
+# Dependencies are declared here, and in each crate, when code first uses them.
+# Library versions: ADR-0010. Allowed dependencies between crates: ADR-0011.
+[workspace.dependencies]

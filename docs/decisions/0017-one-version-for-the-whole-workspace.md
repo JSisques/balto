@@ -1,6 +1,6 @@
 # ADR-0017: One version for the whole workspace
 
-- **Status:** Accepted
+- **Status:** Accepted, amended by ADR-0019
 - **Date:** 2026-12-16
 
 ## Decision
