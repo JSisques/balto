@@ -9,7 +9,6 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 | Topic | Recommendation | Where |
 |-------|----------------|-------|
 | Model adapter | One OpenAI-compatible Chat Completions adapter | [ADR-0005](decisions/0005-mvp-uses-local-models-only.md) |
-| Non-interactive CLI mode | Keep it next to the TUI, for scripts, tests, and benchmarks | [ADR-0008](decisions/0008-tui-in-the-mvp.md) |
 
 ## Needed before the first line of code
 

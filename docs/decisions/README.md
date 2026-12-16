@@ -11,7 +11,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0005](0005-mvp-uses-local-models-only.md) | The MVP uses local models only | Accepted (OpenAI-compatible adapter proposed) |
 | [0006](0006-mvp-scope.md) | MVP scope | Amended by ADR-0008 |
 | [0007](0007-release-please-and-first-version.md) | Releases with release-please, starting at v0.1.0 | Accepted |
-| [0008](0008-tui-in-the-mvp.md) | The MVP includes the TUI | Accepted (non-interactive CLI mode proposed) |
+| [0008](0008-tui-in-the-mvp.md) | The MVP includes the TUI | Accepted |
 
 ## Template
 

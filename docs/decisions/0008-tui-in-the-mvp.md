@@ -1,6 +1,6 @@
 # ADR-0008: The MVP includes the TUI
 
-- **Status:** Accepted (non-interactive CLI mode proposed)
+- **Status:** Accepted
 - **Date:** 2026-12-16
 - **Amends:** [ADR-0004](0004-layered-runtime-with-native-and-external-agents.md) (interfaces after the runtime), [ADR-0006](0006-mvp-scope.md) (MVP interface)
 
