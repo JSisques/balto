@@ -15,7 +15,7 @@ It works with cloud and local models directly, and with external agent runtimes 
 | Principle | Meaning |
 |-----------|---------|
 | Control | The runtime owns the loop, state, context, and tools of its agents |
-| Efficiency | Token budgets, compaction, caching, and routing, measured per task |
+| Efficiency | A primary goal: as few tokens as possible per task completed correctly, measured, not claimed ([ADR-0016](docs/decisions/0016-token-efficiency-is-a-primary-goal.md)) |
 | Provider agnostic | No dependency on one provider, model, or runtime |
 | Observability | Every call, token, cost, and event is recorded |
 | Recoverability | Runs can be paused, cancelled, and resumed |

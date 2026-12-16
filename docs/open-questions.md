@@ -32,7 +32,8 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 | Permissions and isolation | Policy model, approvals, and process isolation for tools | Phase 2 |
 | Compaction and recovery strategy | How history is compacted and how a run resumes | Phases 3 and 4 |
 | Persistence | Whether SQLite is enough, given concurrency, deployment, and recovery | Phase 4 |
-| Benchmarks | Tasks and quality criteria to compare cost and quality with OpenCode and Gentle AI | Phase 5 |
+| Token optimization strategies | Which strategies Balto applies, in which order, decided from measurements ([ADR-0016](decisions/0016-token-efficiency-is-a-primary-goal.md)) | Phase 3 |
+| Benchmarks | Tasks and quality criteria to compare tokens, cost, and quality with OpenCode, Claude Code, and Gentle AI | Phase 3 |
 | External runtime contract | The `AgentBackend` contract, per integration | Phase 8 |
 
 ## Not about code
