@@ -20,6 +20,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0014](0014-ci-checks-and-branch-protection.md) | CI checks and branch protection | Accepted |
 | [0015](0015-public-repository-dual-licensed.md) | Public repository, dual-licensed MIT OR Apache-2.0 | Accepted |
 | [0016](0016-token-efficiency-is-a-primary-goal.md) | Token efficiency is a primary goal | Accepted |
+| [0017](0017-one-version-for-the-whole-workspace.md) | One version for the whole workspace | Accepted |
 
 ## Template
 
