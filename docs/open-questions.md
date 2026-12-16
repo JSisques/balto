@@ -2,7 +2,7 @@
 
 Undecided topics, ordered by the phase that needs them. When one is resolved, remove it from here and link the ADR that answers it.
 
-Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.md)), the first inference provider ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), the MVP scope and first toolset ([ADR-0006](decisions/0006-mvp-scope.md), [ADR-0008](decisions/0008-tui-in-the-mvp.md)), the release process ([ADR-0007](decisions/0007-release-please-and-first-version.md)), the interface contract ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)), and the core libraries ([ADR-0010](decisions/0010-core-libraries.md)).
+Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.md)), the first inference provider ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), the MVP scope and first toolset ([ADR-0006](decisions/0006-mvp-scope.md), [ADR-0008](decisions/0008-tui-in-the-mvp.md)), the release process ([ADR-0007](decisions/0007-release-please-and-first-version.md)), the interface contract ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)), the core libraries ([ADR-0010](decisions/0010-core-libraries.md)), and the workspace layout ([ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)).
 
 ## Pending confirmation of a recommendation
 
@@ -15,7 +15,7 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 | Topic | What needs deciding |
 |-------|---------------------|
 | State and event model | The exact commands and events of the contract in [ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md), and how a session's state is represented |
-| Workspace layout for the MVP | Which crates exist at `v0.1.0`, and the release-please release type for the Cargo workspace |
+| Release type for the workspace | How release-please versions a Cargo workspace of several crates and one binary ([ADR-0007](decisions/0007-release-please-and-first-version.md), [ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)) |
 | Configuration file | Format and location of the configuration (models, MCP servers, limits) |
 | CI | Which checks run on every pull request |
 | License | Which license the repository uses, if it goes public |

@@ -142,35 +142,27 @@ The issue-to-pull-request workflow is the first target use case: analyse the rep
 
 Sessions survive interruptions. Persisted: session identity and configuration, agent state, relevant messages and results, plan and progress, tool calls, events, budgets and usage, checkpoints, and references to external artifacts. The event log must be enough to reconstruct what happened. SQLite is the `proposed` starting point; the final choice is an [open question](open-questions.md).
 
-## Workspace layout (proposed)
+## Workspace layout
+
+Balto follows DDD and hexagonal architecture. Each bounded context keeps its domain and application layers in a crate with no infrastructure dependencies, and its adapters in separate crates, so Cargo enforces the dependency rule ([ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)). The session is the one aggregate of the MVP. Domain events stay internal; `balto-runtime` translates them into the public protocol events.
 
 ```text
 balto/
 ├── Cargo.toml
-├── apps/
-│   ├── cli/
-│   ├── tui/
-│   └── server/
-└── crates/
-    ├── kernel/
-    ├── agent-runtime/
-    ├── agent-orchestrator/
-    ├── context-engine/
-    ├── prompt-engine/
-    ├── model-gateway/
-    ├── model-providers/
-    ├── agent-backends/
-    ├── tool-runtime/
-    ├── tool-registry/
-    ├── session-engine/
-    ├── memory-engine/
-    ├── planning-engine/
-    ├── permission-engine/
-    ├── cost-engine/
-    ├── observability/
-    ├── mcp-client/
-    └── mcp-server/
+├── crates/
+│   ├── balto-protocol        # Published language: public commands and events (serde only)
+│   ├── balto-session         # Agent Runtime context: domain (Session aggregate, domain events) + application (use cases, ports)
+│   ├── balto-models          # Model Gateway context: domain + ports
+│   ├── balto-models-openai   # Adapter: OpenAI-compatible API (reqwest)
+│   ├── balto-tools           # Tool Runtime context: domain (tool specs, approval policy) + ports
+│   ├── balto-tools-native    # Adapters: files, search, shell
+│   ├── balto-tools-mcp       # Adapter: MCP (rmcp)
+│   └── balto-runtime         # Host: owns Tokio, wires use cases and adapters, exposes the protocol over channels
+└── apps/
+    └── balto                 # Driving adapters: TUI and CLI, one binary
 ```
+
+Later contexts (context engine, persistence, cost, orchestrator, external agents, MCP server, HTTP server) get their crates with the phase that needs them.
 
 Libraries of the MVP ([ADR-0010](decisions/0010-core-libraries.md)): Tokio, Reqwest, Serde, Tracing, Ratatui, and `rmcp`. Later, `not decided`: Axum for the HTTP server, SQLx with SQLite for persistence.
 

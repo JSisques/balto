@@ -14,6 +14,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0008](0008-tui-in-the-mvp.md) | The MVP includes the TUI | Accepted |
 | [0009](0009-interfaces-talk-to-the-runtime-through-commands-and-events.md) | Interfaces talk to the runtime through commands and events | Accepted |
 | [0010](0010-core-libraries.md) | Core libraries | Accepted |
+| [0011](0011-ddd-and-hexagonal-workspace-layout.md) | DDD and hexagonal workspace layout | Accepted |
 
 ## Template
 
