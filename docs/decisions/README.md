@@ -17,6 +17,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0011](0011-ddd-and-hexagonal-workspace-layout.md) | DDD and hexagonal workspace layout | Accepted |
 | [0012](0012-protocol-commands-and-events.md) | Protocol commands and events of the MVP | Accepted (scope of `AlwaysThisSession` proposed) |
 | [0013](0013-configuration-file.md) | Configuration file | Accepted (global file location proposed) |
+| [0014](0014-ci-checks-and-branch-protection.md) | CI checks and branch protection | Accepted |
 
 ## Template
 

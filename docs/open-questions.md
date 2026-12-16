@@ -2,7 +2,7 @@
 
 Undecided topics, ordered by the phase that needs them. When one is resolved, remove it from here and link the ADR that answers it.
 
-Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.md)), the first inference provider ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), the MVP scope and first toolset ([ADR-0006](decisions/0006-mvp-scope.md), [ADR-0008](decisions/0008-tui-in-the-mvp.md)), the release process ([ADR-0007](decisions/0007-release-please-and-first-version.md)), the interface contract ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)), the core libraries ([ADR-0010](decisions/0010-core-libraries.md)), the workspace layout ([ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)), the protocol of the MVP ([ADR-0012](decisions/0012-protocol-commands-and-events.md)), and the configuration file ([ADR-0013](decisions/0013-configuration-file.md)).
+Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.md)), the first inference provider ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), the MVP scope and first toolset ([ADR-0006](decisions/0006-mvp-scope.md), [ADR-0008](decisions/0008-tui-in-the-mvp.md)), the release process ([ADR-0007](decisions/0007-release-please-and-first-version.md)), the interface contract ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)), the core libraries ([ADR-0010](decisions/0010-core-libraries.md)), the workspace layout ([ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)), the protocol of the MVP ([ADR-0012](decisions/0012-protocol-commands-and-events.md)), the configuration file ([ADR-0013](decisions/0013-configuration-file.md)), and CI ([ADR-0014](decisions/0014-ci-checks-and-branch-protection.md)).
 
 ## Pending confirmation of a recommendation
 
@@ -17,7 +17,6 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 | Topic | What needs deciding |
 |-------|---------------------|
 | Release type for the workspace | How release-please versions a Cargo workspace of several crates and one binary ([ADR-0007](decisions/0007-release-please-and-first-version.md), [ADR-0011](decisions/0011-ddd-and-hexagonal-workspace-layout.md)) |
-| CI | Which checks run on every pull request |
 | License | Which license the repository uses, if it goes public |
 
 ## Needed by phase 1 (minimal runtime)
