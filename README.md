@@ -25,6 +25,10 @@ It works with cloud and local models directly, and with external agent runtimes 
 
 Start at [docs/README.md](docs/README.md): [architecture](docs/architecture.md), [decisions](docs/decisions/README.md), [open questions](docs/open-questions.md), and the [roadmap](ROADMAP.md).
 
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT), at your option. Unless you explicitly state otherwise, any contribution you submit for inclusion in Balto is dual-licensed as above, without any additional terms or conditions.
+
 ## Name
 
 A harness is what a sled dog wears. The human is the musher, the orchestrator is the lead dog, and each agent pulls with its own context. Balto led the final leg of the 1925 serum run to Nome ([ADR-0001](docs/decisions/0001-project-name-balto.md)).

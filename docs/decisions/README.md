@@ -18,6 +18,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0012](0012-protocol-commands-and-events.md) | Protocol commands and events of the MVP | Accepted (scope of `AlwaysThisSession` proposed) |
 | [0013](0013-configuration-file.md) | Configuration file | Accepted (global file location proposed) |
 | [0014](0014-ci-checks-and-branch-protection.md) | CI checks and branch protection | Accepted |
+| [0015](0015-public-repository-dual-licensed.md) | Public repository, dual-licensed MIT OR Apache-2.0 | Accepted |
 
 ## Template
 
