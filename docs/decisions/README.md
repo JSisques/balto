@@ -16,6 +16,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0010](0010-core-libraries.md) | Core libraries | Accepted |
 | [0011](0011-ddd-and-hexagonal-workspace-layout.md) | DDD and hexagonal workspace layout | Accepted |
 | [0012](0012-protocol-commands-and-events.md) | Protocol commands and events of the MVP | Accepted (scope of `AlwaysThisSession` proposed) |
+| [0013](0013-configuration-file.md) | Configuration file | Accepted (global file location proposed) |
 
 ## Template
 
