@@ -1,6 +1,6 @@
 # ADR-0006: MVP scope
 
-- **Status:** Accepted
+- **Status:** Amended by ADR-0008
 - **Date:** 2026-12-16
 
 ## Decision

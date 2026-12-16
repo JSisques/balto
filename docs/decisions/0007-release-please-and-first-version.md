@@ -1,6 +1,6 @@
 # ADR-0007: Releases with release-please, starting at v0.1.0
 
-- **Status:** Accepted (pre-1.0 behaviour and release token proposed)
+- **Status:** Accepted
 - **Date:** 2026-12-16
 
 ## Decision

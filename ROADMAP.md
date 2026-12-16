@@ -1,12 +1,12 @@
 # Roadmap
 
-What Balto builds next, in order. The runtime comes first; interfaces come after it is validated ([ADR-0004](docs/decisions/0004-layered-runtime-with-native-and-external-agents.md)). What is still undecided is in [open questions](docs/open-questions.md).
+What Balto builds next, in order. The runtime comes first, with the TUI as its only interface in the MVP ([ADR-0004](docs/decisions/0004-layered-runtime-with-native-and-external-agents.md), [ADR-0008](docs/decisions/0008-tui-in-the-mvp.md)). What is still undecided is in [open questions](docs/open-questions.md).
 
 When a phase is planned, add its ADRs and issues here. When it ships and is checked, remove it from here.
 
 ## Next: v0.1.0, the MVP
 
-A terminal coding agent on a local repository, with local models: the agent loop, file and terminal tools behind approvals, an MCP client, and an iteration limit ([ADR-0005](docs/decisions/0005-mvp-uses-local-models-only.md), [ADR-0006](docs/decisions/0006-mvp-scope.md)). Done when it fixes a failing test in a real repository with a local model and at least one MCP server.
+A terminal coding agent on a local repository, with local models: the agent loop, file and terminal tools behind approvals, an MCP client, an iteration limit, and a TUI ([ADR-0005](docs/decisions/0005-mvp-uses-local-models-only.md), [ADR-0006](docs/decisions/0006-mvp-scope.md), [ADR-0008](docs/decisions/0008-tui-in-the-mvp.md)). Done when it fixes a failing test in a real repository with a local model and at least one MCP server.
 
 Before the first line of code: the [open questions](docs/open-questions.md) marked as needed before code.
 
@@ -23,4 +23,4 @@ Before the first line of code: the [open questions](docs/open-questions.md) mark
 | 7. Multi-agent | Subagents, isolated contexts, delegation, planning, dependencies, verification | |
 | 8. External runtimes | Adapters for runtimes with a supported API: Claude Agent SDK, OpenCode, others | |
 | 9. Engineering workflows | GitHub issues, change planning, implementation, tests, review, pull request preparation | |
-| 10. Interfaces | Full CLI, TUI, stable API, further integrations | |
+| 10. Interfaces | Full CLI, a complete TUI, stable API, further integrations | |

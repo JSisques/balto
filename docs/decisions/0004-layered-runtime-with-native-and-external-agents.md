@@ -1,6 +1,6 @@
 # ADR-0004: Layered runtime with native and external agents
 
-- **Status:** Accepted
+- **Status:** Accepted, amended by ADR-0008
 - **Date:** 2026-12-16
 
 ## Decision

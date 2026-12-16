@@ -4,7 +4,7 @@ Balto is a runtime and harness for AI agents, written in Rust. It owns the agent
 
 It is not another chat with tools, nor a clone of an existing coding agent. It is the infrastructure to create, run, observe, and coordinate autonomous agents, software engineering agents first.
 
-Status: design only. Nothing in this document is built yet. The layer split and the two agent modes are decided ([ADR-0004](decisions/0004-layered-runtime-with-native-and-external-agents.md)); everything else is labelled `proposed` or `not decided`.
+Status: design only. Nothing in this document is built yet. The layer split and the two agent modes are decided ([ADR-0004](decisions/0004-layered-runtime-with-native-and-external-agents.md)), and the TUI is the one interface built with the runtime in the MVP, as a client of its events ([ADR-0008](decisions/0008-tui-in-the-mvp.md)); everything else is labelled `proposed` or `not decided`.
 
 ## Principles
 
