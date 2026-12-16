@@ -8,6 +8,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0002](0002-rust-as-implementation-language.md) | Rust as the implementation language | Accepted |
 | [0003](0003-documentation-and-adrs.md) | Documentation in `docs/`, decisions as ADRs, diagrams in Mermaid | Accepted |
 | [0004](0004-layered-runtime-with-native-and-external-agents.md) | Layered runtime with native and external agents | Accepted |
+| [0005](0005-mvp-uses-local-models-only.md) | The MVP uses local models only | Accepted (OpenAI-compatible adapter proposed) |
 
 ## Template
 

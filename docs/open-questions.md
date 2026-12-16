@@ -2,14 +2,13 @@
 
 Undecided topics, ordered by the phase that needs them. When one is resolved, remove it from here and link the ADR that answers it.
 
-The project name was answered by [ADR-0001](decisions/0001-project-name-balto.md).
+The project name was answered by [ADR-0001](decisions/0001-project-name-balto.md), and the first inference provider by [ADR-0005](decisions/0005-mvp-uses-local-models-only.md).
 
 ## Needed before the first line of code
 
 | Topic | What needs deciding |
 |-------|---------------------|
-| MVP scope | What the first usable version does, and what it leaves out |
-| First inference provider | Which provider the first agent talks to |
+| MVP scope | What the first usable version does beyond local models ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), and what it leaves out |
 | First toolset | Which tools the first agent can call |
 | Core libraries | Async runtime, HTTP client, serialization, and their versions |
 | License | Which license the repository uses, if it goes public |
