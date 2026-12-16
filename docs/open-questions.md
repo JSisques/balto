@@ -2,15 +2,24 @@
 
 Undecided topics, ordered by the phase that needs them. When one is resolved, remove it from here and link the ADR that answers it.
 
-The project name was answered by [ADR-0001](decisions/0001-project-name-balto.md), and the first inference provider by [ADR-0005](decisions/0005-mvp-uses-local-models-only.md).
+Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.md)), the first inference provider ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), the MVP scope and first toolset ([ADR-0006](decisions/0006-mvp-scope.md)), and the release process ([ADR-0007](decisions/0007-release-please-and-first-version.md)).
+
+## Pending confirmation of a recommendation
+
+| Topic | Recommendation | Where |
+|-------|----------------|-------|
+| Model adapter | One OpenAI-compatible Chat Completions adapter | [ADR-0005](decisions/0005-mvp-uses-local-models-only.md) |
+| Pre-1.0 breaking changes | `bump-minor-pre-major: true` | [ADR-0007](decisions/0007-release-please-and-first-version.md) |
+| Release token | `RELEASE_PLEASE_TOKEN`, fine-grained, this repository only | [ADR-0007](decisions/0007-release-please-and-first-version.md) |
 
 ## Needed before the first line of code
 
 | Topic | What needs deciding |
 |-------|---------------------|
-| MVP scope | What the first usable version does beyond local models ([ADR-0005](decisions/0005-mvp-uses-local-models-only.md)), and what it leaves out |
-| First toolset | Which tools the first agent can call |
-| Core libraries | Async runtime, HTTP client, serialization, and their versions |
+| Core libraries | Async runtime, HTTP client, serialization, MCP client, and their versions |
+| Workspace layout for the MVP | Which crates exist at `v0.1.0`, and the release-please release type for the Cargo workspace |
+| Configuration file | Format and location of the configuration (models, MCP servers, limits) |
+| CI | Which checks run on every pull request |
 | License | Which license the repository uses, if it goes public |
 
 ## Needed by phase 1 (minimal runtime)

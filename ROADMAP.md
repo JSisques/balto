@@ -4,9 +4,11 @@ What Balto builds next, in order. The runtime comes first; interfaces come after
 
 When a phase is planned, add its ADRs and issues here. When it ships and is checked, remove it from here.
 
-## Next: define the MVP
+## Next: v0.1.0, the MVP
 
-Not defined yet. Its scope is the first [open question](docs/open-questions.md).
+A terminal coding agent on a local repository, with local models: the agent loop, file and terminal tools behind approvals, an MCP client, and an iteration limit ([ADR-0005](docs/decisions/0005-mvp-uses-local-models-only.md), [ADR-0006](docs/decisions/0006-mvp-scope.md)). Done when it fixes a failing test in a real repository with a local model and at least one MCP server.
+
+Before the first line of code: the [open questions](docs/open-questions.md) marked as needed before code.
 
 ## Phases
 

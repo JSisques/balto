@@ -9,6 +9,8 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0003](0003-documentation-and-adrs.md) | Documentation in `docs/`, decisions as ADRs, diagrams in Mermaid | Accepted |
 | [0004](0004-layered-runtime-with-native-and-external-agents.md) | Layered runtime with native and external agents | Accepted |
 | [0005](0005-mvp-uses-local-models-only.md) | The MVP uses local models only | Accepted (OpenAI-compatible adapter proposed) |
+| [0006](0006-mvp-scope.md) | MVP scope | Accepted |
+| [0007](0007-release-please-and-first-version.md) | Releases with release-please, starting at v0.1.0 | Accepted (pre-1.0 behaviour and release token proposed) |
 
 ## Template
 
