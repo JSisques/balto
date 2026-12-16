@@ -1,6 +1,6 @@
 # ADR-0005: The MVP uses local models only
 
-- **Status:** Accepted (OpenAI-compatible adapter proposed)
+- **Status:** Accepted
 - **Date:** 2026-12-16
 
 ## Decision

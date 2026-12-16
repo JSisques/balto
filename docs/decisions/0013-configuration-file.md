@@ -1,6 +1,6 @@
 # ADR-0013: Configuration file
 
-- **Status:** Accepted (global file location proposed)
+- **Status:** Accepted
 - **Date:** 2026-12-16
 
 ## Decision

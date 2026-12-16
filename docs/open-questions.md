@@ -8,8 +8,6 @@ Answered so far: the project name ([ADR-0001](decisions/0001-project-name-balto.
 
 | Topic | Recommendation | Where |
 |-------|----------------|-------|
-| Model adapter | One OpenAI-compatible Chat Completions adapter | [ADR-0005](decisions/0005-mvp-uses-local-models-only.md) |
-| Global configuration location | `~/.config/balto/balto.toml` on every platform | [ADR-0013](decisions/0013-configuration-file.md) |
 | Scope of an "always" approval | Shell: the exact command line. File writes: the tool, on any path inside the workspace | [ADR-0012](decisions/0012-protocol-commands-and-events.md) |
 
 ## Needed before the first line of code
