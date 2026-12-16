@@ -172,7 +172,7 @@ balto/
     └── mcp-server/
 ```
 
-Libraries to evaluate, `not decided`: Tokio, Axum, Serde, SQLx with SQLite, Ratatui, Reqwest, Tracing.
+Libraries of the MVP ([ADR-0010](decisions/0010-core-libraries.md)): Tokio, Reqwest, Serde, Tracing, Ratatui, and `rmcp`. Later, `not decided`: Axum for the HTTP server, SQLx with SQLite for persistence.
 
 ## Relation to other tools
 
