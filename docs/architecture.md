@@ -55,7 +55,7 @@ flowchart TD
 
 ## Interfaces and the runtime
 
-Interfaces talk to the runtime only through serializable **commands** (start a session, send a prompt, reply to an approval, cancel) and **events** (streamed output, tool calls and results, approval requests, errors, completion). In the MVP they share one process, connected by channels; the runtime owns its executor, so a GPUI app or an HTTP server can be added later as one more client ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)). The commands and events of the MVP are listed in [ADR-0012](decisions/0012-protocol-commands-and-events.md).
+Interfaces talk to the runtime only through serializable **commands** (start a session, send a prompt, reply to an approval, cancel) and **events** (streamed output, tool calls and results, approval requests, errors, completion). In the MVP they share one process, connected by channels; the runtime owns its executor, so a GPUI app or an HTTP server can be added later as one more client ([ADR-0009](decisions/0009-interfaces-talk-to-the-runtime-through-commands-and-events.md)). The commands and events of the MVP are listed in [ADR-0012](decisions/0012-protocol-commands-and-events.md), the approval scopes in [ADR-0018](decisions/0018-scope-of-an-always-approval.md), and their JSON form in [ADR-0020](decisions/0020-wire-format-of-the-protocol.md). They are defined as types in `balto-protocol`, which depends only on `serde`.
 
 ```mermaid
 flowchart LR

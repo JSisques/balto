@@ -5,4 +5,9 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 
+# Only serde: interfaces depend on this crate without pulling in the runtime (ADR-0011).
 [dependencies]
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

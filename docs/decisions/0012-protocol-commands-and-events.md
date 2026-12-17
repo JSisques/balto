@@ -1,6 +1,6 @@
 # ADR-0012: Protocol commands and events of the MVP
 
-- **Status:** Accepted, scope of `AlwaysThisSession` superseded by ADR-0018
+- **Status:** Accepted, scope of `AlwaysThisSession` superseded by ADR-0018, amended by ADR-0020
 - **Date:** 2026-12-16
 
 ## Decision
