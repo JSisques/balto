@@ -164,7 +164,11 @@ balto/
 
 Later contexts (context engine, persistence, cost, orchestrator, external agents, MCP server, HTTP server) get their crates with the phase that needs them.
 
-Libraries of the MVP ([ADR-0010](decisions/0010-core-libraries.md)): Tokio, Reqwest, Serde, Tracing, Ratatui, and `rmcp`. Later, `not decided`: Axum for the HTTP server, SQLx with SQLite for persistence.
+Libraries of the MVP ([ADR-0010](decisions/0010-core-libraries.md)): Tokio, Reqwest, Serde, Tracing, Ratatui, and `rmcp`; `toml` parses the configuration ([ADR-0021](decisions/0021-toml-crate-for-the-configuration-file.md)). Later, `not decided`: Axum for the HTTP server, SQLx with SQLite for persistence.
+
+## Configuration
+
+`balto-runtime` loads `balto.toml` from `~/.config/balto/` and from the workspace root, merges them table by table with the project winning, and resolves `{env:VAR}` from the environment at start ([ADR-0013](decisions/0013-configuration-file.md)). Keys and rules: [configuration.md](configuration.md).
 
 ## Relation to other tools
 

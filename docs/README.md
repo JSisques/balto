@@ -7,6 +7,7 @@ Everything about Balto is documented here. If it is not in `docs/`, it does not 
 | Document | Read it when you want to know |
 |----------|-------------------------------|
 | [architecture.md](architecture.md) | How the pieces fit together and how an agent run flows through them |
+| [configuration.md](configuration.md) | Where `balto.toml` lives, how the files merge, and every key |
 | [repository.md](repository.md) | How this GitHub repository is configured |
 | [ROADMAP.md](../ROADMAP.md) | What is built next, phase by phase |
 | [open-questions.md](open-questions.md) | What is still undecided |
