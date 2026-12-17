@@ -24,6 +24,7 @@ Each file records one decision: what was decided, why, and what it costs.
 | [0018](0018-scope-of-an-always-approval.md) | Scope of an "always" approval | Accepted |
 | [0019](0019-release-please-bumps-the-workspace-version-with-toml-updaters.md) | release-please bumps the workspace version with TOML updaters | Accepted |
 | [0020](0020-wire-format-of-the-protocol.md) | Wire format of the protocol | Accepted |
+| [0021](0021-toml-crate-for-the-configuration-file.md) | The `toml` crate parses the configuration file | Accepted |
 
 ## Template
 
