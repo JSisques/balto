@@ -12,3 +12,5 @@ repository = "https://github.com/JSisques/balto"
 # Dependencies are declared here, and in each crate, when code first uses them.
 # Library versions: ADR-0010. Allowed dependencies between crates: ADR-0011.
 [workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
